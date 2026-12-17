@@ -1,0 +1,11 @@
+# Dữ liệu sinh ra khi chạy toolkit — KHÔNG đẩy lên (backup có IMEI, log có số serial máy)
+tools/
+backup/
+logs/
+_script_cu/
+*.img
+*.der
+progress.txt
+gpt.txt
+bootpart.txt
+erased.txt

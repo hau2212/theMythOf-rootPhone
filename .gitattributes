@@ -1,0 +1,3 @@
+# Giữ nguyên CRLF + UTF-8 của file .bat (cmd.exe cần CRLF) — không để git đổi xuống dòng
+*.bat  -text
+*.md   text eol=lf
